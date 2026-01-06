@@ -1,13 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net9.0</TargetFramework>
     <OutputType>Library</OutputType>
     <Version>1.0.5</Version>
     <Copyright>Copyright © 2021 MaxHwoy</Copyright>
     <Company>MaxHwoy</Company>
     <Description>Wrapper .NET Core library around DevIL, IL, and ILU libraries.</Description>
     <Authors>MaxHwoy</Authors>
+    <LangVersion>default</LangVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
